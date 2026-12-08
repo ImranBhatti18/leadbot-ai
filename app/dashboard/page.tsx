@@ -52,7 +52,7 @@ export default async function DashboardPage() {
         <div className="flex items-center justify-between mb-8">
           <div>
             <h1 className="text-2xl font-bold">Your AI Agents</h1>
-            <p className="text-sm text-zinc-400">Apne business ke liye AI sales & support bots manage karein.</p>
+            <p className="text-sm text-zinc-400">Create and manage AI sales & support agents for your business.</p>
           </div>
           <Link
             href="/dashboard/new"
@@ -66,9 +66,9 @@ export default async function DashboardPage() {
         {!bots || bots.length === 0 ? (
           <div className="border border-dashed border-zinc-800 rounded-2xl p-12 text-center">
             <Bot className="w-10 h-10 text-zinc-600 mx-auto mb-3" />
-            <h2 className="font-semibold text-lg mb-1">Abhi koi bot nahi bana</h2>
+            <h2 className="font-semibold text-lg mb-1">No AI agents created yet</h2>
             <p className="text-sm text-zinc-400 mb-5">
-              Upar &quot;Create New Bot&quot; button par click karke apna pehla AI agent banayein.
+              Click the &quot;Create New Bot&quot; button to create your first AI agent.
             </p>
             <Link
               href="/dashboard/new"
